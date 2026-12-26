@@ -1,0 +1,61 @@
+{
+  "_binding_meta": {
+    "delivery_mode": "DRY_RUN_FILE_ONLY",
+    "whop_gate": "Bind Discord role-gated channel webhook URL in consumer/webhook_consumer.py via DISCORD_WEBHOOK_URL",
+    "never_auto_sent": true
+  },
+  "username": "SignalVault Deal-Flow Desk",
+  "embeds": [
+    {
+      "title": "SignalVault Daily Deal-Flow Brief — 2026-12-26",
+      "url": "https://bm8-signalvault.pages.dev/",
+      "color": 1332013,
+      "description": "Zero-PII entity-level B2B triggers pulled from official federal and state public filings. Ready for Whop-gated Pro Broker ($99/mo), Desk ($249/mo), and NY Cannabis Radar ($149/mo) rooms.",
+      "fields": [
+        {
+          "name": "SEC Form D (10-Day Window)",
+          "value": "2,003 filings · Latest: 2026-12-23",
+          "inline": true
+        },
+        {
+          "name": "SBA 504 / 7(a) Index",
+          "value": "373,324 total (62,077 504)",
+          "inline": true
+        },
+        {
+          "name": "NY OCM Active Licenses",
+          "value": "2,386 active · Latest: 2026-12-18",
+          "inline": true
+        }
+      ],
+      "footer": {
+        "text": "SignalVault · Silent Directive LLC · Independent commercial publisher (16 CFR 461.2)"
+      },
+      "timestamp": "2026-12-26T19:31:17Z"
+    },
+    {
+      "title": "SEC Form D — Non-Pooled Operating Raises (Top 5)",
+      "color": 1981023,
+      "description": "**EVPWR Bplus LLC** (Scottsdale, AZ) — Other | Raise: **$6,930,000** (Sold: $6,930,000, Rule 506(b)) · [SEC Filing](https://www.sec.gov/Archives/edgar/data/2171694/000217169426000001/xslFormDX01/primary_doc.xml)\n**Springphy AI, Inc.** (Orange, CT) — Other Technology | Raise: **$5,000,000** (Sold: $200,000, Rule 506(b)) · [SEC Filing](https://www.sec.gov/Archives/edgar/data/2171700/000217170026000001/xslFormDX01/primary_doc.xml)\n**Healthcare Automation Services Inc.** (Phoenixville, PA) — Other Technology | Raise: **$4,025,000** (Sold: $2,524,997, Rule 506(b)) · [SEC Filing](https://www.sec.gov/Archives/edgar/data/2171456/000217145626000001/xslFormDX01/primary_doc.xml)\n**608 Azalea, LLC** (Prosper, TX) — Residential | Raise: **$4,000,000** (Sold: $0, Rule 506(c)) · [SEC Filing](https://www.sec.gov/Archives/edgar/data/2171927/000217192726000001/xslFormDX01/primary_doc.xml)\n**NZE, LLC** (Scottsdale, AZ) — Manufacturing | Raise: **$3,000,000** (Sold: $2,800,000, Rule 506(b)) · [SEC Filing](https://www.sec.gov/Archives/edgar/data/2171369/000217136926000001/xslFormDX01/primary_doc.xml)",
+      "footer": {
+        "text": "Tier: Pro Broker ($99/mo) & Desk ($249/mo) · Source: efts.sec.gov"
+      }
+    },
+    {
+      "title": "SBA 504 & 7(a) Commercial Borrowers (Top 5 Sample)",
+      "color": 4144966,
+      "description": "**PRECISION MOVING & STORAGE CORPORATION** (Los Angeles, CA 91311) — `SBA-504` · Manufacturing & Industrial · [SBA FOIA](https://data.sba.gov/dataset/7-a-504-foia)\n**SGCA PROPERTIES, LLC** (Austin, TX 78756) — `SBA-504` · Commercial Real Estate & Build · [SBA FOIA](https://data.sba.gov/dataset/7-a-504-foia)\n**American Medical Endoscopy, Inc.** (Gainesville, FL 32653) — `SBA-504` · Healthcare & Medical · [SBA FOIA](https://data.sba.gov/dataset/7-a-504-foia)\n**Springfield Hospitality, LLC** (Springfield, OH 45502) — `SBA-504` · Hospitality & Lodging · [SBA FOIA](https://data.sba.gov/dataset/7-a-504-foia)\n**Koenig and Sons Equipment, Inc.** (Saint Paul, MN 55117) — `SBA-504` · Automotive & Fleet · [SBA FOIA](https://data.sba.gov/dataset/7-a-504-foia)",
+      "footer": {
+        "text": "Tier: Pro Broker ($99/mo) & Desk ($249/mo) · Source: data.sba.gov"
+      }
+    },
+    {
+      "title": "NY OCM Cannabis License Radar (Latest 5 Active Grants)",
+      "color": 3560212,
+      "description": "**Two Oaks Brooklyn LLC (DBA Kaya Bliss Dispensary Church Ave)** (Brooklyn, NY) — `OCM-CAURD-26-000374` · Adult-Use Conditional Retail Dispensary License (Issued 2026-12-18) · [NY OCM Record](https://data.ny.gov/resource/jskf-tt3q.json?license_number=OCM-CAURD-26-000374)\n**Breuklyn Flower Inc.** (New York, NY) — `OCM-PT3B-26-000190` · Adult-Use Processor Type Three-Branding (Issued 2026-12-18) · [NY OCM Record](https://data.ny.gov/resource/jskf-tt3q.json?license_number=OCM-PT3B-26-000190)\n**CG Farms LLC** (New York, NY) — `OCM-PT3B-26-000191` · Adult-Use Processor Type Three-Branding (Issued 2026-12-18) · [NY OCM Record](https://data.ny.gov/resource/jskf-tt3q.json?license_number=OCM-PT3B-26-000191)\n**SHELLARD SKYE RANCH LLC (DBA BTB)** (Washington County, NY) — `OCM-CULT-26-000265` · Adult-Use Cultivator License (Issued 2026-12-17) · [NY OCM Record](https://data.ny.gov/resource/jskf-tt3q.json?license_number=OCM-CULT-26-000265)\n**Ecosage Farm LLC** (Tioga County, NY) — `OCM-CULT-26-000266` · Adult-Use Cultivator License (Issued 2026-12-17) · [NY OCM Record](https://data.ny.gov/resource/jskf-tt3q.json?license_number=OCM-CULT-26-000266)",
+      "footer": {
+        "text": "Tier: NY Cannabis Radar ($149/mo) & Desk ($249/mo) · Source: data.ny.gov"
+      }
+    }
+  ]
+}
